@@ -44,7 +44,7 @@ Rendering our component will yield the following markup:
 
 **getting the css**
 
-CSJS leaves it up to the user how the CSS should be injected into the page. It could be either extracted into a external stylesheet bundle, or dynamically embedded into the page. This should probably be done automatically on a project-level basis via the [csjs-injectify](https://github.com/rtsao/csjs-injectify) browserify transform or browserify plugin (coming soon). But below is an example on how to get the scoped CSS out of CSJS.
+CSJS leaves it up to the user how the CSS should be injected into the page. It could be either extracted into a external stylesheet bundle, or dynamically embedded into the page. It is recommended that you do this automatically on a project-level basis via the [csjs-injectify](https://github.com/rtsao/csjs-injectify) browserify transform or browserify plugin (coming soon). But below is an example on how to get the scoped CSS out of CSJS.
 ```javascript
 var styles = require('./styles.js');
 var getCss = require('csjs/get-css');

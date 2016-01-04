@@ -1,0 +1,1 @@
+The scoping mechanism found in CSJS involves replacing class names and other identifiers in CSS with unique, generated hashes to preclude name collisions. This is the same technique employed CSS Modules and others.

@@ -35,7 +35,7 @@ export default class Foo extends Component {
 }
 ```
 
-Alternatively, you can use something like the https://github.com/JedWatson/classnames module to combine classes into a single string.
+Alternatively, you can use something like the [classnames](https://github.com/JedWatson/classnames) module to combine classes into a single string.
 
 ```js
 import React, { Component, PropTypes } from 'react';

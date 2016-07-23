@@ -4,15 +4,15 @@ For example:
 
 ```js
 module.exports = csjs`
-    .foo  {
-      font-size: '20px';
-    }
+  .foo  {
+    font-size: '20px';
+  }
 
-    .bar {
-      color: red;
-    }
+  .bar {
+    color: red;
+  }
 
-    .both extends .bar, .foo {}
+  .both extends .bar, .foo {}
 `
 ```
 

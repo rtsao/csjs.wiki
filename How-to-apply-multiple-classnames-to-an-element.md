@@ -2,7 +2,7 @@ The most idiomatic "CSS Modules" approach would to create a single class that is
 
 For example:
 
-```
+```js
 module.exports = csjs`
     .foo  {
       font-size: '20px';
@@ -16,7 +16,7 @@ module.exports = csjs`
 `
 ```
 
-```
+```js
 import React, { Component, PropTypes } from 'react';
 import csjs from 'csjs';
 import styles from './styles';
@@ -37,7 +37,7 @@ export default class Foo extends Component {
 
 Alternatively, you can use something like the https://github.com/JedWatson/classnames module to combine classes into a single string.
 
-```
+```js
 import React, { Component, PropTypes } from 'react';
 import csjs from 'csjs';
 import styles from './styles';
@@ -59,7 +59,7 @@ export default class Foo extends Component {
 
 Or just concat the names together:
 
-```
+```js
 import React, { Component, PropTypes } from 'react';
 import csjs from 'csjs';
 import styles from './styles';

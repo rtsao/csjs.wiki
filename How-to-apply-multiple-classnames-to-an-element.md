@@ -78,3 +78,23 @@ export default class Foo extends Component {
   }
 }
 ```
+
+```js
+import React, { Component, PropTypes } from 'react';
+import csjs from 'csjs';
+import styles from './styles';
+import insertCss from 'insert-css';
+import classNames from 'classnames';
+
+insertCss(csjs.getCss(styles));
+
+export default class Foo extends Component {
+  render() {
+    return (
+      <div className={`${styles.foo} ${styles.bar}`}>
+        { this.props.children }
+      </div>
+    );
+  }
+}
+```
